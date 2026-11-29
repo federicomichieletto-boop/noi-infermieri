@@ -488,6 +488,7 @@ nav .brand img.navsky{width:auto;height:52px;border-radius:0;object-fit:contain;
   </div>
   <div class="btns">
    <a class="btn solid" id="wa" href="#">Condividi su WhatsApp</a>
+   <a class="btn solid" id="fbs" href="#" target="_blank" rel="noopener">Condividi su Facebook</a>
    <button class="btn" id="cp" type="button">Copia il link della pagina</button>
    <a class="btn" href="#vota">Rivedi date e seggi</a>
   </div>
@@ -582,6 +583,8 @@ if(FORM_URL){fb.href=FORM_URL;fb.removeAttribute("aria-disabled");$("formnote").
 const url=""||location.href.split("#")[0];
 const msg=`Elezioni OPI Venezia: dal 13 al 16 dicembre vota NOI INFERMIERI LA VOSTRA VOCE su tutte e tre le schede. Seggi, programma e candidati: ${url}`;
 document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
+const fbUrl=/utm_/.test(url)?url:"https://noi-infermieri.netlify.app/?utm_source=facebook&utm_campaign=generale";
+document.getElementById("fbs").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(fbUrl);
 document.getElementById("cp").addEventListener("click",async()=>{const o=document.getElementById("copied");try{await navigator.clipboard.writeText(url);o.textContent="Link copiato."}catch(err){o.textContent="Copia questo link: "+url}});
 }
 </script>
