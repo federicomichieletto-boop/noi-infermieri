@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noi Infermieri – La vostra voce</title>
-<meta name="description" content="Lista Noi Infermieri – La vostra voce, elezioni OPI Venezia 2027-2030. Si vota dal 13 al 16 dicembre 2026.">
+<meta name="description" content="Lista Noi Infermieri – La vostra voce, elezioni OPI Venezia 2027-2030. Grazie a tutti i colleghi: ora, al lavoro.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -275,13 +275,21 @@ nav .brand img.navsky{width:auto;height:52px;border-radius:0;object-fit:contain;
 .share .social .btn{gap:10px}
 .share .social .btns{flex-direction:row;flex-wrap:wrap}
 footer a{color:inherit}
+#grazie{border-top:0!important;padding-top:clamp(28px,4vw,56px)!important}
+.grazie{display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:start}
+.grazie h2{font-size:clamp(44px,7vw,84px);line-height:1;margin:6px 0 18px;color:var(--gdeep)}
+.grazie p{font-size:18px;line-height:1.6;margin:0 0 14px}
+.grazie .auguri{background:#fff;border-left:0;border-radius:14px;padding:16px 20px;box-shadow:0 2px 0 rgba(0,0,0,.06);color:#7a1d22;font-weight:600}
+.grazie .firma{font-weight:800;color:var(--gdeep)}
+.gcard{margin:0}.gcard img{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+@media(max-width:820px){.grazie{grid-template-columns:1fr}.gcard{max-width:460px}}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="041c88be-a096-4b78-b91d-aca3a963fa22"></script>
 </head>
 <body>
 <nav aria-label="Principale">
  <a class="brand" href="#home"><img src="img/logo.jpg" alt="">Noi Infermieri<img class="navsky" src="img/skyline-nav.png" alt="Venezia"></a>
- <div class="links"><a href="#vota">Come si vota</a><a href="#programma">Programma</a><a href="#candidati">Candidati</a><a href="#proposte">Proposte</a><a href="#chi-siamo">Chi siamo</a><a href="#contatti">Contatti</a></div>
+ <div class="links"><a href="#grazie">Grazie</a><a href="#programma">Programma</a><a href="#candidati">Candidati</a><a href="#proposte">Proposte</a><a href="#chi-siamo">Chi siamo</a><a href="#contatti">Contatti</a></div>
 </nav>
 
 <header class="hero band" id="home">
@@ -304,95 +312,26 @@ footer a{color:inherit}
 
 </svg>
    <p class="sub">Una professione che evolve. Un Ordine che incide.<br>La nostra lista per l'OPI Venezia, quadriennio 2027-2030.</p>
-   <div class="datebox"><b>13 – 16 dicembre</b><span>si vota in ospedale, dalle 10:30 alle 16:00</span></div>
-   <div class="cta"><a class="btn solid" href="#vota">Dove e come votare</a><a class="btn" href="#programma">Leggi il programma</a><a class="btn" href="#candidati">I 27 candidati</a></div>
-   <div class="cd" id="cd" aria-live="polite"><span class="lbl" id="cdl">Al voto decisivo mancano</span><div class="u"><b id="cdd">--</b><small>giorni</small></div><div class="u"><b id="cdh">--</b><small>ore</small></div><div class="u"><b id="cdm">--</b><small>minuti</small></div><div class="u"><b id="cds">--</b><small>secondi</small></div></div>
+   <div class="datebox"><b>Grazie!</b><span>Le elezioni si sono concluse: ora, al lavoro.</span></div>
+   <div class="cta"><a class="btn solid" href="#grazie">Il nostro grazie</a><a class="btn" href="#programma">Leggi il programma</a><a class="btn" href="#candidati">I 27 candidati</a></div>
   </div>
   
  </div>
 </header>
 <div class="flag" aria-hidden="true"></div>
 
-<section class="band vote sec s-light" id="vota">
- <div class="wrap">
-  <div class="sechead"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M9.5 13.5l2 2 3.5-4"/></svg></span><span class="kick">Elezioni 13-16 dicembre</span></div>
-  <h2>Come e dove si vota</h2>
-  <p class="lead">Il voto decisivo è in terza convocazione, dal 13 al 16 dicembre, dalle 10:30 alle 16:00, valida con qualsiasi numero di votanti. Il seggio è unico e si sposta ogni giorno: scegli il più comodo, aprilo nelle mappe e salvalo nel tuo calendario.</p>
-  <div class="top">
-   <div class="mapbox"><svg class="map" viewBox="0 0 540 500" role="img" aria-label="Mappa schematica della provincia di Venezia con i tre ospedali sede di seggio: Mestre, San Donà di Piave e Mirano">
-<rect width="540" height="500" fill="var(--land)"/>
-<polygon points="187,535 187,461 192,401 208,342 229,305 255,282 302,260 354,238 411,201 473,171 525,149 598,126 598,535" fill="var(--sea)"/>
-<polygon points="177,461 135,424 114,379 130,334 151,297 166,267 177,249 208,238 239,215 265,197 286,215 302,245 296,260 250,282 226,305 205,342 190,401 185,461" fill="var(--lagoon)"/>
-<text x="390" y="386" class="mlab sea">Mare Adriatico</text>
-<text x="146" y="364" class="mlab lag">Laguna</text>
-<circle cx="200" cy="284" r="4" fill="var(--mute)"/><text x="208" y="300" class="mlab">Venezia</text>
-<circle cx="171" cy="447" r="4" fill="var(--mute)"/><text x="161" y="451" class="mlab" text-anchor="end">Chioggia</text>
-<circle cx="462" cy="33" r="4" fill="var(--mute)"/><text x="470" y="38" class="mlab">Portogruaro</text>
-<circle cx="65" cy="293" r="4" fill="var(--mute)"/><text x="73" y="309" class="mlab">Dolo</text>
-<g class="pin" data-k="angelo"><path d="M160 232 c-11 -14 -17 -22 -17 -31 a17 17 0 0 1 34 0 c0 9 -6 17 -17 31z" fill="#b3262e" stroke="#fff" stroke-width="2.5"/><circle cx="160" cy="201" r="6" fill="#fff"/>
-<text x="182" y="198" text-anchor="start" class="plab">Mestre · Ospedale dell'Angelo</text><text x="182" y="218" text-anchor="start" class="pday">13 e 16 dic</text></g>
-<g class="pin" data-k="sandona"><path d="M321 141 c-11 -14 -17 -22 -17 -31 a17 17 0 0 1 34 0 c0 9 -6 17 -17 31z" fill="#b3262e" stroke="#fff" stroke-width="2.5"/><circle cx="321" cy="110" r="6" fill="#fff"/>
-<text x="343" y="107" text-anchor="start" class="plab">San Donà di Piave</text><text x="343" y="127" text-anchor="start" class="pday">14 dic</text></g>
-<g class="pin" data-k="mirano"><path d="M82 243 c-11 -14 -17 -22 -17 -31 a17 17 0 0 1 34 0 c0 9 -6 17 -17 31z" fill="#b3262e" stroke="#fff" stroke-width="2.5"/><circle cx="82" cy="212" r="6" fill="#fff"/>
-<text x="60" y="209" text-anchor="end" class="plab">Mirano</text><text x="60" y="229" text-anchor="end" class="pday">15 dic</text></g>
-</svg><p class="mapnote">Mappa schematica. Tocca un segnaposto per vedere il seggio; per le indicazioni stradali usa i pulsanti Google Maps o Apple Mappe.</p></div>
-   <ul class="seggi" id="seggi"><li class="seggio" data-k="angelo" data-day="2026-12-13"><div class="d">13<small>domenica</small></div><div class="p">Ospedale dell&#x27;Angelo, Mestre</div><div class="a">Via Paccagnella 11, piano terra, Aula BLU</div>
-<div class="acts"><a class="sb" href="https://www.google.com/maps/search/?api=1&amp;query=Ospedale%20dell%27Angelo%2C%20Via%20Paccagnella%2011%2C%20Mestre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Google Maps</a><a class="sb" href="https://maps.apple.com/?q=Ospedale%20dell%27Angelo%2C%20Via%20Paccagnella%2011%2C%20Mestre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Apple Mappe</a>
-<details class="cal"><summary class="sb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Aggiungi al calendario</summary><div class="calm">
-<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;dates=20261213T103000/20261213T160000&amp;ctz=Europe/Rome&amp;details=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE.&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU" target="_blank" rel="noopener">Google Calendar<small>Android e browser</small></a>
-<a href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;startdt=2026-12-13T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-13T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook.com<small>account personale Microsoft</small></a>
-<a href="https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;startdt=2026-12-13T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-13T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook di lavoro<small>Microsoft 365</small></a>
-<a href="cal/voto-13-dicembre.ics">iPhone, iPad e Mac<small>Calendario Apple</small></a>
-<a href="cal/voto-13-dicembre.ics" download>Altro calendario<small>file .ics</small></a>
-</div></details></div></li>
-<li class="seggio" data-k="sandona" data-day="2026-12-14"><div class="d">14<small>lunedì</small></div><div class="p">Ospedale di San Donà di Piave</div><div class="a">Via Nazario Sauro 25, Aula Girardi</div>
-<div class="acts"><a class="sb" href="https://www.google.com/maps/search/?api=1&amp;query=Ospedale%20di%20San%20Don%C3%A0%20di%20Piave%2C%20Via%20Nazario%20Sauro%2025%2C%20San%20Don%C3%A0%20di%20Piave" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Google Maps</a><a class="sb" href="https://maps.apple.com/?q=Ospedale%20di%20San%20Don%C3%A0%20di%20Piave%2C%20Via%20Nazario%20Sauro%2025%2C%20San%20Don%C3%A0%20di%20Piave" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Apple Mappe</a>
-<details class="cal"><summary class="sb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Aggiungi al calendario</summary><div class="calm">
-<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20San%20Don%C3%A0%20di%20Piave&amp;dates=20261214T103000/20261214T160000&amp;ctz=Europe/Rome&amp;details=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE.&amp;location=Ospedale%20di%20San%20Don%C3%A0%20di%20Piave%2C%20Via%20Nazario%20Sauro%2025%2C%20Aula%20Girardi" target="_blank" rel="noopener">Google Calendar<small>Android e browser</small></a>
-<a href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20San%20Don%C3%A0%20di%20Piave&amp;startdt=2026-12-14T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-14T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20di%20San%20Don%C3%A0%20di%20Piave%2C%20Via%20Nazario%20Sauro%2025%2C%20Aula%20Girardi&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook.com<small>account personale Microsoft</small></a>
-<a href="https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20San%20Don%C3%A0%20di%20Piave&amp;startdt=2026-12-14T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-14T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20di%20San%20Don%C3%A0%20di%20Piave%2C%20Via%20Nazario%20Sauro%2025%2C%20Aula%20Girardi&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook di lavoro<small>Microsoft 365</small></a>
-<a href="cal/voto-14-dicembre.ics">iPhone, iPad e Mac<small>Calendario Apple</small></a>
-<a href="cal/voto-14-dicembre.ics" download>Altro calendario<small>file .ics</small></a>
-</div></details></div></li>
-<li class="seggio" data-k="mirano" data-day="2026-12-15"><div class="d">15<small>martedì</small></div><div class="p">Ospedale di Mirano</div><div class="a">Via Giacobbe Sartor 1, Edificio 12, 1° piano, Aula 1 Dirigenza Medica</div>
-<div class="acts"><a class="sb" href="https://www.google.com/maps/search/?api=1&amp;query=Ospedale%20di%20Mirano%2C%20Mirano%20VE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Google Maps</a><a class="sb" href="https://maps.apple.com/?q=Ospedale%20di%20Mirano%2C%20Mirano%20VE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Apple Mappe</a>
-<details class="cal"><summary class="sb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Aggiungi al calendario</summary><div class="calm">
-<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20Mirano&amp;dates=20261215T103000/20261215T160000&amp;ctz=Europe/Rome&amp;details=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE.&amp;location=Ospedale%20di%20Mirano%2C%20Via%20Giacobbe%20Sartor%201%2C%20Edificio%2012%2C%201%C2%B0%20piano%2C%20Aula%201%20Dirigenza%20Medica" target="_blank" rel="noopener">Google Calendar<small>Android e browser</small></a>
-<a href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20Mirano&amp;startdt=2026-12-15T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-15T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20di%20Mirano%2C%20Via%20Giacobbe%20Sartor%201%2C%20Edificio%2012%2C%201%C2%B0%20piano%2C%20Aula%201%20Dirigenza%20Medica&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook.com<small>account personale Microsoft</small></a>
-<a href="https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20di%20Mirano&amp;startdt=2026-12-15T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-15T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20di%20Mirano%2C%20Via%20Giacobbe%20Sartor%201%2C%20Edificio%2012%2C%201%C2%B0%20piano%2C%20Aula%201%20Dirigenza%20Medica&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook di lavoro<small>Microsoft 365</small></a>
-<a href="cal/voto-15-dicembre.ics">iPhone, iPad e Mac<small>Calendario Apple</small></a>
-<a href="cal/voto-15-dicembre.ics" download>Altro calendario<small>file .ics</small></a>
-</div></details></div></li>
-<li class="seggio" data-k="angelo" data-day="2026-12-16"><div class="d">16<small>mercoledì</small></div><div class="p">Ospedale dell&#x27;Angelo, Mestre</div><div class="a">Via Paccagnella 11, piano terra, Aula BLU</div>
-<div class="acts"><a class="sb" href="https://www.google.com/maps/search/?api=1&amp;query=Ospedale%20dell%27Angelo%2C%20Via%20Paccagnella%2011%2C%20Mestre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Google Maps</a><a class="sb" href="https://maps.apple.com/?q=Ospedale%20dell%27Angelo%2C%20Via%20Paccagnella%2011%2C%20Mestre" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>Apple Mappe</a>
-<details class="cal"><summary class="sb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Aggiungi al calendario</summary><div class="calm">
-<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;dates=20261216T103000/20261216T160000&amp;ctz=Europe/Rome&amp;details=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE.&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU" target="_blank" rel="noopener">Google Calendar<small>Android e browser</small></a>
-<a href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;startdt=2026-12-16T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-16T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook.com<small>account personale Microsoft</small></a>
-<a href="https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Voto%20OPI%20Venezia%20%E2%80%93%20Ospedale%20dell%27Angelo%2C%20Mestre&amp;startdt=2026-12-16T10%3A30%3A00%2B01%3A00&amp;enddt=2026-12-16T16%3A00%3A00%2B01%3A00&amp;location=Ospedale%20dell%27Angelo%2C%20Mestre%2C%20Via%20Paccagnella%2011%2C%20piano%20terra%2C%20Aula%20BLU&amp;body=Elezioni%20OPI%20Venezia%202027-2030.%20Porta%20un%20documento%20d%27identit%C3%A0.%20Su%20tutte%20e%20tre%20le%20schede%20scrivi%3A%20NOI%20INFERMIERI%20LA%20VOSTRA%20VOCE." target="_blank" rel="noopener">Outlook di lavoro<small>Microsoft 365</small></a>
-<a href="cal/voto-16-dicembre.ics">iPhone, iPad e Mac<small>Calendario Apple</small></a>
-<a href="cal/voto-16-dicembre.ics" download>Altro calendario<small>file .ics</small></a>
-</div></details></div></li>
-</ul>
+<section class="band sec s-light" id="grazie">
+ <div class="wrap grazie">
+  <div class="gtext">
+   <p class="kick">Elezioni OPI Venezia 2027-2030</p>
+   <h2>Grazie.</h2>
+   <p>Care colleghe, cari colleghi,<br>le elezioni per il rinnovo degli organi dell'OPI Venezia si sono concluse e la lista Noi Infermieri – La vostra voce ha ricevuto la vostra fiducia.</p>
+   <p>Il primo grazie va a ciascuno di voi che ci ha dato il proprio voto: è un segno di fiducia che sentiamo come una responsabilità. Ma vogliamo ringraziare anche tutte le colleghe e tutti i colleghi che, in quattro giornate di dicembre, tra un turno e l'altro, si sono recati alle urne per esprimere il proprio voto, qualunque esso fosse. La partecipazione è la forza di una professione: ogni scheda inserita nell'urna ha detto che l'Ordine ci riguarda e che vogliamo contare.</p>
+   <p>Ora è il momento di rimboccarci le maniche. Ci aspettano quattro anni di lavoro per il futuro della nostra professione e per ciò che sta alla base del ruolo dell'Ordine: la tutela della salute dei cittadini, attraverso infermieri competenti, riconosciuti e rispettati. Lo faremo con il programma che vi abbiamo presentato, con la stessa presenza nei luoghi di lavoro che vi abbiamo promesso, e continuando ad ascoltarvi: sarà l'Ordine di tutti gli iscritti, senza distinzioni.</p>
+   <p class="auguri">Cogliamo l'occasione per augurare a voi e alle vostre famiglie un sereno Natale e buone feste. Un pensiero speciale a chi trascorrerà queste giornate in reparto, sul territorio, a domicilio o in turno di notte: anche questo è prendersi cura.</p>
+   <p class="firma">Noi Infermieri – La vostra voce</p>
   </div>
-  <div class="howto">
-   <div>
-    <h3>Tre schede, un solo nome</h3>
-    <div class="schede" aria-label="Le tre schede compilate">
-     <div class="scheda"><span class="t">Consiglio Direttivo</span><span class="w">Noi Infermieri la vostra voce</span><span></span></div>
-     <div class="scheda"><span class="t">Commissione d'Albo Infermieri</span><span class="w">Noi Infermieri la vostra voce</span><span></span></div>
-     <div class="scheda"><span class="t">Revisori dei Conti (scheda gialla)</span><span class="w">Noi Infermieri la vostra voce</span><span></span></div>
-    </div>
-   </div>
-   <div>
-    <ol class="steps">
-     <li>Porta un <strong>documento d'identità valido</strong>. Non si vota per delega.</li>
-     <li>Ricevi tre schede: due bianche e una <strong>gialla</strong>.</li>
-     <li>Su <strong>tutte e tre</strong> scrivi <strong>NOI INFERMIERI LA VOSTRA VOCE</strong>.</li>
-     <li>Inserisci ogni scheda nella sua urna. Con il tuo voto dai forza alla professione: scegli chi rappresenterà gli infermieri della provincia di Venezia nei prossimi quattro anni.</li>
-    </ol>
-    <p class="note">Le prime due convocazioni (28 novembre – 1 dicembre e 5 – 8 dicembre, 9:00-12:00, sede OPI di Mestre) sono valide solo se vota almeno 2/5 o 1/5 degli iscritti. Fonte: <a href="https://www.opivenezia.it/elezioni-2026" target="_blank" rel="noopener">avviso di convocazione OPI Venezia</a>.</p>
-   </div>
-  </div>
+  <figure class="gcard"><img src="img/grazie.jpg" width="1080" height="1350" alt="Grazie. A chi ci ha dato fiducia e a tutte le colleghe e i colleghi che sono andati a votare. Ora, al lavoro: per il futuro della professione e per la salute dei cittadini. Buon Natale e buone feste."></figure>
  </div>
 </section>
 
@@ -488,14 +427,13 @@ footer a{color:inherit}
  <div class="wrap">
   <div>
    <h2>Fai girare la voce</h2>
-   <p>Il modo più utile per aiutarci è mandare questa pagina ai colleghi e ricordare loro le date. Per domande, proposte o per darci una mano usa il modulo nella sezione <a href="#proposte" style="color:#fff">Le tue proposte</a>.</p>
+   <p>Continuate a seguirci e a far girare la voce tra i colleghi: questo sito resta il punto di riferimento sul nostro lavoro. Per domande, proposte o per darci una mano usa il modulo nella sezione <a href="#proposte" style="color:#fff">Le tue proposte</a>.</p>
    <p id="copied" aria-live="polite"></p>
   </div>
   <div class="btns">
    <a class="btn solid" id="wa" href="#">Condividi su WhatsApp</a>
    <a class="btn solid" id="fbs" href="#" target="_blank" rel="noopener">Condividi su Facebook</a>
    <button class="btn" id="cp" type="button">Copia il link della pagina</button>
-   <a class="btn" href="#vota">Rivedi date e seggi</a>
   </div>
  </div>
  <div class="wrap social">
@@ -560,7 +498,7 @@ function tick(){
  let s=Math.max(0,Math.floor((target-now)/1000));
  $("cdl").textContent=label;$("cdd").textContent=Math.floor(s/86400);s%=86400;$("cdh").textContent=pad(Math.floor(s/3600));s%=3600;$("cdm").textContent=pad(Math.floor(s/60));$("cds").textContent=pad(s%60);
 }
-const iv=setInterval(tick,1000);tick();
+// conto alla rovescia sospeso dopo le elezioni
 // seggio di oggi (ora italiana)
 const it=new Date(Date.now()+3600e3).toISOString().slice(0,10);
 document.querySelectorAll(".seggio").forEach(li=>{if(li.dataset.day===it)li.classList.add("today")});
@@ -594,7 +532,7 @@ const fb=$("formbtn");
 if(FORM_URL){fb.href=FORM_URL;fb.removeAttribute("aria-disabled");$("formnote").textContent="Si apre in una nuova finestra.";}else{fb.addEventListener("click",ev=>ev.preventDefault())}
 // share
 const url=""||location.href.split("#")[0];
-const msg=`Elezioni OPI Venezia: dal 13 al 16 dicembre vota NOI INFERMIERI LA VOSTRA VOCE su tutte e tre le schede. Seggi, programma e candidati: ${url}`;
+const msg=`Grazie a tutte le colleghe e i colleghi! Noi Infermieri – La vostra voce: programma, squadra e prossimi passi per l'OPI Venezia 2027-2030: ${url}`;
 document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
 const fbUrl=/utm_/.test(url)?url:"https://noi-infermieri.netlify.app/?utm_source=facebook&utm_campaign=generale";
 document.getElementById("fbs").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(fbUrl);
